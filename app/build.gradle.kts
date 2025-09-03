@@ -54,6 +54,9 @@ dependencies {
     implementation(libs.retrofit)
     implementation(libs.converter.gson)
 
+    //kotlin-coroutines
+    implementation(libs.kotlinx.coroutines.core)
+
     //viewmodel
     implementation(libs.androidx.lifecycle.viewmodel.ktx)
 
